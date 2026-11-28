@@ -1,0 +1,20 @@
+{
+	"zenserver":
+	{
+		"islocalhost": true,
+		"hostname": "[::1]",
+		"remotehostnames": [
+			"130.74.96.103",
+			"hostname://DESKTOP-T7ANL3O.cs.olemiss.edu"
+		],
+		"hostport": 8558,
+		"hostauth":
+		{
+			"type": "password",
+			"username": "ue",
+			"password": "E0B9595944FA0408781B37B243BE8AA4"
+		},
+		"projectid": "SpeedDaddy.b7983d7d",
+		"oplogid": "Windows"
+	}
+}
